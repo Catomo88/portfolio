@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-21",
+  "generated_at": "2026-11-24",
   "projects": [
     {
       "name": "AI_Movie",
@@ -259,39 +259,16 @@
       "display_name": "축구 승부예측",
       "tool": "Claude Code",
       "summary": "월드컵 경기 승부예측을 실시간으로 공유·채점하는 친목용 웹 게임.",
-      "tags": [
-        "Web"
-      ],
+      "tags": [],
       "status": "live",
-      "last_commit": "2026-06-26",
+      "last_commit": null,
       "links": {
-        "repo": "https://github.com/Catomo88/soccer-toto",
+        "repo": null,
         "live": "https://soccer-toto.web.app"
       },
-      "fingerprint": 1782429239.8684876,
-      "summary_stale": false,
-      "log": [
-        {
-          "date": "2026-06-26",
-          "text": "3위 순위표 압축 행 레이아웃으로 교체(모바일 가로 스크롤 제거) + 파라과이 vs 호주(6/28 11:00) 시드 정정"
-        },
-        {
-          "date": "2026-06-26",
-          "text": "메인을 16강 진출 추적(베스트 3위 순위표)로 교체 - FIFA랭킹+승리확률+잔여경기, Firestore wc2026_thirdplace 실시간 구독+추적작업 자동갱신. 게임 페이지는 templates/로 보존, 누적순위 탭 유지"
-        },
-        {
-          "date": "2026-06-25",
-          "text": "경우의 수에 32강 대진 추가 - 2위(승·무)→캐나다(6/28 SoFi), 3위→조1위(독일 유력·미확정)"
-        },
-        {
-          "date": "2026-06-19",
-          "text": "경우의 수 펼치기 압축 - 문장체→핵심만 단문 4줄"
-        },
-        {
-          "date": "2026-06-19",
-          "text": "경우의 수 정정: 비기면 16강 확정(체코 동률 시 승자승 2위). 2026 월드컵 동률 1순위가 맞대결"
-        }
-      ],
+      "fingerprint": 0.0,
+      "summary_stale": true,
+      "log": [],
       "log_private": false,
       "activity_30d": 0
     },
@@ -400,6 +377,27 @@
       ],
       "log_private": false,
       "activity_30d": 177
+    },
+    {
+      "name": "아이작품",
+      "display_name": "아이작품",
+      "tool": "Claude Code",
+      "summary": "",
+      "tags": [
+        "Python",
+        "Web"
+      ],
+      "status": "wip",
+      "last_commit": null,
+      "links": {
+        "repo": null,
+        "live": null
+      },
+      "fingerprint": 0.0,
+      "summary_stale": true,
+      "log": [],
+      "log_private": false,
+      "activity_30d": 0
     },
     {
       "name": "여행계획",
