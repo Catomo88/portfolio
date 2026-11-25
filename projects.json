@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-24",
+  "generated_at": "2026-11-25",
   "projects": [
     {
       "name": "AI_Movie",
@@ -104,7 +104,7 @@
         }
       ],
       "log_private": false,
-      "activity_30d": 4
+      "activity_30d": 2
     },
     {
       "name": "Health",
@@ -267,7 +267,7 @@
         "live": "https://soccer-toto.web.app"
       },
       "fingerprint": 0.0,
-      "summary_stale": true,
+      "summary_stale": false,
       "log": [],
       "log_private": false,
       "activity_30d": 0
@@ -376,7 +376,7 @@
         }
       ],
       "log_private": false,
-      "activity_30d": 177
+      "activity_30d": 161
     },
     {
       "name": "아이작품",
@@ -566,7 +566,7 @@
       "summary_stale": false,
       "log": [],
       "log_private": true,
-      "activity_30d": 130
+      "activity_30d": 129
     }
   ]
 }
