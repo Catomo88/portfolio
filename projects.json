@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-25",
+  "generated_at": "2026-11-26",
   "projects": [
     {
       "name": "AI_Movie",
@@ -104,7 +104,7 @@
         }
       ],
       "log_private": false,
-      "activity_30d": 2
+      "activity_30d": 0
     },
     {
       "name": "Health",
@@ -158,37 +158,16 @@
         "Actions"
       ],
       "status": "wip",
-      "last_commit": "2026-10-29",
+      "last_commit": null,
       "links": {
-        "repo": "https://github.com/Catomo88/kbo-card",
+        "repo": null,
         "live": null
       },
-      "fingerprint": 1793251337.5981207,
-      "summary_stale": false,
-      "log": [
-        {
-          "date": "2026-10-29",
-          "text": "선발 노트에 유리한 점·변수, 공식 부상자명단 이력 반영"
-        },
-        {
-          "date": "2026-10-29",
-          "text": "진행 개수 표시, AI 호출 시간 제한, 메인 페이지 바로가기"
-        },
-        {
-          "date": "2026-10-29",
-          "text": "불펜 투수 상대팀 기록 undefined로 Firestore 저장 실패"
-        },
-        {
-          "date": "2026-10-29",
-          "text": "선발 공략 노트: 경기 선택 분석(선발 노트 + 불펜 카드) 추가"
-        },
-        {
-          "date": "2026-10-27",
-          "text": "비시즌 자동 휴식: 리그 데이터 없으면 스크래퍼 graceful skip(exit 0), 크론은 3-10월만 실행"
-        }
-      ],
+      "fingerprint": 0.0,
+      "summary_stale": true,
+      "log": [],
       "log_private": false,
-      "activity_30d": 5
+      "activity_30d": 0
     },
     {
       "name": "Kids_Watch",
@@ -273,6 +252,48 @@
       "activity_30d": 0
     },
     {
+      "name": "Time_table",
+      "display_name": "Time_table",
+      "tool": "Claude Code",
+      "summary": "",
+      "tags": [
+        "Python",
+        "Web"
+      ],
+      "status": "wip",
+      "last_commit": "2026-11-26",
+      "links": {
+        "repo": "https://github.com/Catomo88/time_table",
+        "live": null
+      },
+      "fingerprint": 1795682175.9286177,
+      "summary_stale": true,
+      "log": [
+        {
+          "date": "2026-11-26",
+          "text": "두 아이 통합 A4 주간표(요일 열·흑백 구분) 신설, 서원 카드 판독성 개편, 웹 색 통일"
+        },
+        {
+          "date": "2026-11-26",
+          "text": "'다가오는 요일'이 지난 날짜로 표시되던 문제 — 다음 주 요일은 +7일"
+        },
+        {
+          "date": "2026-11-26",
+          "text": "서원 카드·A4 주간표 다시 만들기: 월 창의과학·금 종이접기 반영, 월 태권도 제거"
+        },
+        {
+          "date": "2026-11-26",
+          "text": "시간표 반영: 서원이 종이접기 유지(복구)·월요일 태권도 삭제"
+        },
+        {
+          "date": "2026-11-26",
+          "text": "자동 반영: 시간표 변경 요청 처리 [skip ci]"
+        }
+      ],
+      "log_private": false,
+      "activity_30d": 8
+    },
+    {
       "name": "Vision_FB_SW",
       "display_name": "비전 검사 피드백",
       "tool": "Claude Code",
@@ -292,7 +313,7 @@
       "summary_stale": false,
       "log": [],
       "log_private": true,
-      "activity_30d": 24
+      "activity_30d": 23
     },
     {
       "name": "결함진단피드백_SW",
@@ -376,7 +397,7 @@
         }
       ],
       "log_private": false,
-      "activity_30d": 161
+      "activity_30d": 130
     },
     {
       "name": "아이작품",
@@ -417,7 +438,7 @@
       "summary_stale": false,
       "log": [],
       "log_private": true,
-      "activity_30d": 10
+      "activity_30d": 6
     },
     {
       "name": "인스타툰",
@@ -566,7 +587,7 @@
       "summary_stale": false,
       "log": [],
       "log_private": true,
-      "activity_30d": 129
+      "activity_30d": 127
     }
   ]
 }
