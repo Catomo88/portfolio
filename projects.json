@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-26",
+  "generated_at": "2026-11-27",
   "projects": [
     {
       "name": "AI_Movie",
@@ -164,7 +164,7 @@
         "live": null
       },
       "fingerprint": 0.0,
-      "summary_stale": true,
+      "summary_stale": false,
       "log": [],
       "log_private": false,
       "activity_30d": 0
@@ -271,6 +271,10 @@
       "log": [
         {
           "date": "2026-11-26",
+          "text": "서준 축구 토 12:30으로, 서원 화상영어 월화목금 19:00-19:20 / 하교·하원 표시를 위·아래 띠로"
+        },
+        {
+          "date": "2026-11-26",
           "text": "두 아이 통합 A4 주간표(요일 열·흑백 구분) 신설, 서원 카드 판독성 개편, 웹 색 통일"
         },
         {
@@ -284,14 +288,10 @@
         {
           "date": "2026-11-26",
           "text": "시간표 반영: 서원이 종이접기 유지(복구)·월요일 태권도 삭제"
-        },
-        {
-          "date": "2026-11-26",
-          "text": "자동 반영: 시간표 변경 요청 처리 [skip ci]"
         }
       ],
       "log_private": false,
-      "activity_30d": 8
+      "activity_30d": 9
     },
     {
       "name": "Vision_FB_SW",
