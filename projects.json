@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27",
+  "generated_at": "2026-11-28",
   "projects": [
     {
       "name": "AI_Movie",
@@ -397,7 +397,7 @@
         }
       ],
       "log_private": false,
-      "activity_30d": 130
+      "activity_30d": 129
     },
     {
       "name": "아이작품",
@@ -438,7 +438,7 @@
       "summary_stale": false,
       "log": [],
       "log_private": true,
-      "activity_30d": 6
+      "activity_30d": 4
     },
     {
       "name": "인스타툰",
