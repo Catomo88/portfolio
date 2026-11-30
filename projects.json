@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29",
+  "generated_at": "2026-11-30",
   "projects": [
     {
       "name": "AI_Movie",
@@ -418,7 +418,7 @@
         }
       ],
       "log_private": false,
-      "activity_30d": 114
+      "activity_30d": 109
     },
     {
       "name": "아이작품",
@@ -442,6 +442,89 @@
       "activity_30d": 0
     },
     {
+      "name": "앱인토스_동네찾기",
+      "display_name": "앱인토스_동네찾기",
+      "tool": "Claude Code",
+      "summary": "",
+      "tags": [
+        "Web"
+      ],
+      "status": "wip",
+      "last_commit": "2026-11-30",
+      "links": {
+        "repo": null,
+        "live": null
+      },
+      "fingerprint": 0.0,
+      "summary_stale": true,
+      "log": [
+        {
+          "date": "2026-11-30",
+          "text": "앱인토스 고객센터 답변 기록 — 실거래가 연동·지역 필터 불가, 검토 요청 보류"
+        },
+        {
+          "date": "2026-11-30",
+          "text": "콘솔 테스트 버전 20261130-4 기록"
+        },
+        {
+          "date": "2026-11-30",
+          "text": "블록 지도에서 서울을 밝은 한 단 높은 판·테두리·이름표로 강조"
+        },
+        {
+          "date": "2026-11-30",
+          "text": "블록 지도를 실제 수도권 모양에 가깝게(14열 배치·경기 동부 육지 채움·서해/강원/충청 표시), 판 윤곽 끊김 수정"
+        },
+        {
+          "date": "2026-11-30",
+          "text": "결과 화면 '닿는 곳' 점토판 블록 지도(수도권 83개 시·구, 지역 필터 연동, 탭하면 동네 상세)"
+        }
+      ],
+      "log_private": false,
+      "activity_30d": 39
+    },
+    {
+      "name": "앱인토스_짠냥",
+      "display_name": "앱인토스_짠냥",
+      "tool": "Claude Code",
+      "summary": "",
+      "tags": [
+        "Python",
+        "Web"
+      ],
+      "status": "wip",
+      "last_commit": "2026-11-30",
+      "links": {
+        "repo": null,
+        "live": null
+      },
+      "fingerprint": 0.0,
+      "summary_stale": true,
+      "log": [
+        {
+          "date": "2026-11-30",
+          "text": "방 넓히기(6→8→10칸), 벽 꾸미기(액자·시계·벽 선반, 선반 위 소품), 짠냥이 벽 선반 점프, 방·가구·소품 전부 3D 뼈대+그림체로 교체"
+        },
+        {
+          "date": "2026-11-30",
+          "text": "3D 뼈대(Blender 등각 정사영)→Flux 그림체 입히기 공정, 소파·커피테이블·커피 시범 적용, 윗면 높이 3D 실측"
+        },
+        {
+          "date": "2026-11-30",
+          "text": "테이블·협탁·책상·선반 윗면에 소품 올리기(같이 옮겨짐), 방 안 생성으로 가구 각도 통일 파이프라인"
+        },
+        {
+          "date": "2026-11-30",
+          "text": "가구·소품 초록 배경 재생성(회색 자국 제거), 섞인 그림 9개 다시 그림, 소품 크기 축소"
+        },
+        {
+          "date": "2026-11-30",
+          "text": "6×6 칸 바닥에 직접 배치·옮기기·돌리기(꾸미기 모드), 고양이가 가구 방향 따라 앉기, 통일 그림자"
+        }
+      ],
+      "log_private": false,
+      "activity_30d": 26
+    },
+    {
       "name": "여행계획",
       "display_name": "여행 계획",
       "tool": "Claude Code",
@@ -459,7 +542,7 @@
       "summary_stale": false,
       "log": [],
       "log_private": true,
-      "activity_30d": 4
+      "activity_30d": 1
     },
     {
       "name": "인스타툰",
@@ -608,7 +691,7 @@
       "summary_stale": false,
       "log": [],
       "log_private": true,
-      "activity_30d": 112
+      "activity_30d": 107
     }
   ]
 }
