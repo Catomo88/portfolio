@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30",
+  "generated_at": "2026-12-01",
   "projects": [
     {
       "name": "AI_Movie",
@@ -418,7 +418,7 @@
         }
       ],
       "log_private": false,
-      "activity_30d": 109
+      "activity_30d": 107
     },
     {
       "name": "아이작품",
@@ -492,7 +492,7 @@
         "Web"
       ],
       "status": "wip",
-      "last_commit": "2026-11-30",
+      "last_commit": "2026-12-01",
       "links": {
         "repo": null,
         "live": null
@@ -500,6 +500,10 @@
       "fingerprint": 0.0,
       "summary_stale": true,
       "log": [
+        {
+          "date": "2026-12-01",
+          "text": "3D 방 시제품(three.js)·36° 동작 그림·소품 반응·모임·외식 항목"
+        },
         {
           "date": "2026-11-30",
           "text": "방 넓히기(6→8→10칸), 벽 꾸미기(액자·시계·벽 선반, 선반 위 소품), 짠냥이 벽 선반 점프, 방·가구·소품 전부 3D 뼈대+그림체로 교체"
@@ -515,14 +519,10 @@
         {
           "date": "2026-11-30",
           "text": "가구·소품 초록 배경 재생성(회색 자국 제거), 섞인 그림 9개 다시 그림, 소품 크기 축소"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "6×6 칸 바닥에 직접 배치·옮기기·돌리기(꾸미기 모드), 고양이가 가구 방향 따라 앉기, 통일 그림자"
         }
       ],
       "log_private": false,
-      "activity_30d": 26
+      "activity_30d": 27
     },
     {
       "name": "여행계획",
@@ -691,7 +691,7 @@
       "summary_stale": false,
       "log": [],
       "log_private": true,
-      "activity_30d": 107
+      "activity_30d": 105
     }
   ]
 }
