@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06",
+  "generated_at": "2026-12-07",
   "projects": [
     {
       "name": "AI_Movie",
@@ -436,7 +436,7 @@
         }
       ],
       "log_private": false,
-      "activity_30d": 104
+      "activity_30d": 98
     },
     {
       "name": "아이작품",
@@ -510,7 +510,7 @@
         "Web"
       ],
       "status": "wip",
-      "last_commit": "2026-12-06",
+      "last_commit": "2026-12-07",
       "links": {
         "repo": null,
         "live": null
@@ -518,6 +518,14 @@
       "fingerprint": 0.0,
       "summary_stale": true,
       "log": [
+        {
+          "date": "2026-12-07",
+          "text": "채널톡 문의2 답변 기록: TDS 선택, AI 표시는 첫 편지 유지"
+        },
+        {
+          "date": "2026-12-06",
+          "text": "방 그림 '만드는 중' 멈춤 수정: 옷 그림 crossorigin, 오염 그림 빼고 찍기, 실패 안내"
+        },
         {
           "date": "2026-12-06",
           "text": "방 자랑하기: 방 구경 링크(visit 코드)·실제 방 그림 카드 저장(번들 20261206-38)"
@@ -529,18 +537,10 @@
         {
           "date": "2026-12-05",
           "text": "스토어 이미지 9장 새 화면으로 다시(버튼 금액·꾸미기 100가지 문구)"
-        },
-        {
-          "date": "2026-12-05",
-          "text": "출시 점검(페이블 2차) — 확대 막기, 목표 시트 자동 안 뜸, 잠금 조건·확률 공개, 버튼 금액, 말 순화, 하루 상한 먼저, 환영 편지(AI 표시), 오류 화면, 문안·문의 갱신"
-        },
-        {
-          "date": "2026-12-05",
-          "text": "헤더 코인 잘림(참은 돈 10만 원부터 만 단위·아이콘 폭 40px), 스토어 이미지 9장·검토 문안·게임위 문의 갱신"
         }
       ],
       "log_private": false,
-      "activity_30d": 159
+      "activity_30d": 161
     },
     {
       "name": "여행계획",
@@ -709,7 +709,7 @@
       "summary_stale": false,
       "log": [],
       "log_private": true,
-      "activity_30d": 101
+      "activity_30d": 95
     }
   ]
 }
