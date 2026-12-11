@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10",
+  "generated_at": "2026-12-11",
   "projects": [
     {
       "name": "AI_Movie",
@@ -88,7 +88,8 @@
       "tool": "Claude Code",
       "summary": "",
       "tags": [
-        "Python"
+        "Python",
+        "Web"
       ],
       "status": "wip",
       "last_commit": null,
@@ -436,7 +437,7 @@
         }
       ],
       "log_private": false,
-      "activity_30d": 255
+      "activity_30d": 222
     },
     {
       "name": "아이작품",
@@ -709,7 +710,7 @@
       "summary_stale": false,
       "log": [],
       "log_private": true,
-      "activity_30d": 84
+      "activity_30d": 66
     }
   ]
 }
