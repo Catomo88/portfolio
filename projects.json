@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11",
+  "generated_at": "2026-12-12",
   "projects": [
     {
       "name": "AI_Movie",
@@ -437,7 +437,7 @@
         }
       ],
       "log_private": false,
-      "activity_30d": 222
+      "activity_30d": 188
     },
     {
       "name": "아이작품",
@@ -511,7 +511,7 @@
         "Web"
       ],
       "status": "wip",
-      "last_commit": "2026-12-10",
+      "last_commit": "2026-12-12",
       "links": {
         "repo": null,
         "live": null
@@ -520,28 +520,28 @@
       "summary_stale": true,
       "log": [
         {
+          "date": "2026-12-12",
+          "text": "토스애즈 시험안 초안(10만 원·2일·첫 참음 단가)"
+        },
+        {
+          "date": "2026-12-11",
+          "text": "대표 전환 지표를 first_hold(직접 조합)로 교체"
+        },
+        {
+          "date": "2026-12-11",
+          "text": "사업자 정보 등록 확인·12-11 대시보드 기록"
+        },
+        {
           "date": "2026-12-10",
           "text": "번들 42 출시"
         },
         {
           "date": "2026-12-10",
           "text": "번들 42 검토 요청"
-        },
-        {
-          "date": "2026-12-10",
-          "text": "번들 42(모자 수정) 기록"
-        },
-        {
-          "date": "2026-12-10",
-          "text": "산타 모자가 일부 동작에서 사라지던 문제 — 빠진 모자 자리표 11개"
-        },
-        {
-          "date": "2026-12-10",
-          "text": "사업자 상태 조회 결과(일반과세자) 기록"
         }
       ],
       "log_private": false,
-      "activity_30d": 184
+      "activity_30d": 187
     },
     {
       "name": "여행계획",
@@ -710,7 +710,7 @@
       "summary_stale": false,
       "log": [],
       "log_private": true,
-      "activity_30d": 66
+      "activity_30d": 59
     }
   ]
 }
