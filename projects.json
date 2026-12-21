@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20",
+  "generated_at": "2026-12-21",
   "projects": [
     {
       "name": "AI_Movie",
@@ -511,7 +511,7 @@
         "Web"
       ],
       "status": "wip",
-      "last_commit": "2026-12-16",
+      "last_commit": "2026-12-21",
       "links": {
         "repo": null,
         "live": null
@@ -520,28 +520,28 @@
       "summary_stale": true,
       "log": [
         {
-          "date": "2026-12-16",
-          "text": "커뮤니티 출시 후기 게시 기록"
+          "date": "2026-12-21",
+          "text": "48 출시 기록"
         },
         {
-          "date": "2026-12-16",
-          "text": "45 검토 취소, 번들 46 검토 요청"
+          "date": "2026-12-21",
+          "text": "번들 48(기존 유저 감사 선물) 검토 요청"
         },
         {
-          "date": "2026-12-16",
-          "text": "평면도에서 산 것·모은 것·특별 소품 그림이 깨지던 것"
+          "date": "2026-12-21",
+          "text": "기존 유저에게도 감사 선물(바로 택배, 보관함으로), 잠긴 선물 편지는 기다리라는 말만"
         },
         {
-          "date": "2026-12-16",
-          "text": "소품 동작의 하얀 배경 조각 제거(잠옷·옷 6벌), 동작 끝에 서기 그림이 끼던 것"
+          "date": "2026-12-21",
+          "text": "번들 47(첫 방문 선물) 검토 요청"
         },
         {
-          "date": "2026-12-16",
-          "text": "번들 45 검토 요청, 홍보로 전환"
+          "date": "2026-12-21",
+          "text": "첫 방문 선물 상자 — 첫 참음 뒤 뜯어 방에 놓고 앉기"
         }
       ],
       "log_private": false,
-      "activity_30d": 206
+      "activity_30d": 215
     },
     {
       "name": "앱인토스_철학한판",
@@ -553,7 +553,7 @@
         "Web"
       ],
       "status": "wip",
-      "last_commit": "2026-12-20",
+      "last_commit": "2026-12-21",
       "links": {
         "repo": null,
         "live": null
@@ -562,28 +562,28 @@
       "summary_stale": true,
       "log": [
         {
-          "date": "2026-12-20",
-          "text": "-8 출시"
+          "date": "2026-12-21",
+          "text": "20261221-10 출시 기록"
         },
         {
-          "date": "2026-12-19",
-          "text": "학파 테스트 참여자 세기: philoHit 함수 + /api/hit"
+          "date": "2026-12-21",
+          "text": "20261221-10 검토 요청 기록"
         },
         {
-          "date": "2026-12-18",
-          "text": "학파 테스트 결과 카드 좌우로 넓힘"
+          "date": "2026-12-21",
+          "text": "결과 화면 '알고 계셨나요' 글자 키움(토스 점검 지적)"
         },
         {
-          "date": "2026-12-18",
-          "text": "맞수 → 반대 학파, 뜻이 바로 안 오는 한 줄 고침"
+          "date": "2026-12-21",
+          "text": "20261221-9 출시 기록"
         },
         {
-          "date": "2026-12-18",
-          "text": "아카데미아 맞수 한 줄: 일화 몰라도 알아듣게"
+          "date": "2026-12-21",
+          "text": "알림 재동의 기록"
         }
       ],
       "log_private": false,
-      "activity_30d": 53
+      "activity_30d": 79
     },
     {
       "name": "여행계획",
@@ -594,7 +594,7 @@
         "Web"
       ],
       "status": "live",
-      "last_commit": "2026-11-02",
+      "last_commit": "2026-12-21",
       "links": {
         "repo": "https://github.com/Catomo88/Trip_Info_src",
         "live": "https://catomo88.github.io/Trip_Info/"
@@ -603,7 +603,7 @@
       "summary_stale": false,
       "log": [],
       "log_private": true,
-      "activity_30d": 0
+      "activity_30d": 2
     },
     {
       "name": "인스타툰",
