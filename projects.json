@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22",
+  "generated_at": "2026-12-23",
   "projects": [
     {
       "name": "AI_Movie",
@@ -344,7 +344,7 @@
         "Web"
       ],
       "status": "wip",
-      "last_commit": "2026-12-15",
+      "last_commit": "2026-12-23",
       "links": {
         "repo": "https://github.com/Catomo88/Vision_FB_SW",
         "live": null
@@ -353,7 +353,7 @@
       "summary_stale": false,
       "log": [],
       "log_private": true,
-      "activity_30d": 15
+      "activity_30d": 19
     },
     {
       "name": "결함진단피드백_SW",
@@ -469,7 +469,7 @@
         "Web"
       ],
       "status": "wip",
-      "last_commit": "2026-12-22",
+      "last_commit": "2026-12-23",
       "links": {
         "repo": null,
         "live": null
@@ -477,6 +477,10 @@
       "fingerprint": 0.0,
       "summary_stale": true,
       "log": [
+        {
+          "date": "2026-12-23",
+          "text": "계산 결과를 연 횟수 세기, 개인정보 안내에 추가 (금액은 보내지 않음)"
+        },
         {
           "date": "2026-12-22",
           "text": "스레드 새 글 게시와 이전 글 삭제 기록"
@@ -492,14 +496,10 @@
         {
           "date": "2026-12-22",
           "text": "링크 미리보기 카드와 공유 정보 추가, 홍보 글감 정리"
-        },
-        {
-          "date": "2026-12-22",
-          "text": "방문 통계 켜기 — 측정 번호 넣음"
         }
       ],
       "log_private": false,
-      "activity_30d": 60
+      "activity_30d": 61
     },
     {
       "name": "앱인토스_짠냥",
@@ -511,7 +511,7 @@
         "Web"
       ],
       "status": "wip",
-      "last_commit": "2026-12-22",
+      "last_commit": "2026-12-23",
       "links": {
         "repo": null,
         "live": null
@@ -520,28 +520,28 @@
       "summary_stale": true,
       "log": [
         {
-          "date": "2026-12-22",
-          "text": "회식 광고 — 입가에 남은 빨대 자국 메우고 맥주잔을 입에 붙임"
+          "date": "2026-12-23",
+          "text": "찜질방·택시 릴스 예약 기록"
         },
         {
-          "date": "2026-12-22",
-          "text": "회식 광고 — 주스 컵을 맥주잔으로, 코골이를 맑은 숨으로 교체"
+          "date": "2026-12-23",
+          "text": "찜질방 편 자막 위치와 릴스 게시안"
         },
         {
-          "date": "2026-12-22",
-          "text": "회식 광고 자는 장면에 진짜 고양이 코골이(CC0) 추가"
+          "date": "2026-12-23",
+          "text": "홍보 영상 2~4편(찜질방·야식·택시) 제작 코드와 대사"
         },
         {
-          "date": "2026-12-22",
-          "text": "회식 광고 — 대사 뒤 여유(깡충 한 번 더), 마지막 로고 아이콘 튀기"
+          "date": "2026-12-23",
+          "text": "우편함에 찜질방 업데이트 편지"
         },
         {
-          "date": "2026-12-22",
-          "text": "회식 광고 대사를 제미나이 음성(무료 AI Studio, Leda)으로 교체"
+          "date": "2026-12-23",
+          "text": "새 테마 NEW 표시, 티켓 얻는 법 안내, 티켓 칸에서 코인 테마 가구도 삼"
         }
       ],
       "log_private": false,
-      "activity_30d": 230
+      "activity_30d": 250
     },
     {
       "name": "앱인토스_철학한판",
@@ -553,7 +553,7 @@
         "Web"
       ],
       "status": "wip",
-      "last_commit": "2026-12-22",
+      "last_commit": "2026-12-23",
       "links": {
         "repo": null,
         "live": null
@@ -562,28 +562,28 @@
       "summary_stale": true,
       "log": [
         {
-          "date": "2026-12-22",
-          "text": "매일 알림: 사용자 최적화 동의 켠 기록"
+          "date": "2026-12-23",
+          "text": "첫 홍보 글 스레드 예약 기록"
         },
         {
-          "date": "2026-12-22",
-          "text": "매일 알림 0건: 커뮤니티 조사와 글 초안"
+          "date": "2026-12-23",
+          "text": "20261223-12 출시 기록"
         },
         {
-          "date": "2026-12-22",
-          "text": "20261222-11 출시 기록"
+          "date": "2026-12-23",
+          "text": "20261223-12 검토 요청 기록"
         },
         {
-          "date": "2026-12-22",
-          "text": "20261222-11 검토 요청 기록"
+          "date": "2026-12-23",
+          "text": "세 번째 한판 뒤 토스 리뷰 요청 추가"
         },
         {
-          "date": "2026-12-22",
-          "text": "검수한 명언 교체를 카드 54장에 반영"
+          "date": "2026-12-23",
+          "text": "매일 알림 집계 확인(완료 2), 리뷰 요청 기능 조사 기록"
         }
       ],
       "log_private": false,
-      "activity_30d": 87
+      "activity_30d": 95
     },
     {
       "name": "여행계획",
@@ -594,7 +594,7 @@
         "Web"
       ],
       "status": "live",
-      "last_commit": "2026-12-21",
+      "last_commit": "2026-12-23",
       "links": {
         "repo": "https://github.com/Catomo88/Trip_Info_src",
         "live": "https://catomo88.github.io/Trip_Info/"
@@ -603,7 +603,7 @@
       "summary_stale": false,
       "log": [],
       "log_private": true,
-      "activity_30d": 2
+      "activity_30d": 3
     },
     {
       "name": "인스타툰",
