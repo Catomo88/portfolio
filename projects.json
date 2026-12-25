@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24",
+  "generated_at": "2026-12-25",
   "projects": [
     {
       "name": "AI_Movie",
@@ -437,7 +437,7 @@
         }
       ],
       "log_private": false,
-      "activity_30d": 74
+      "activity_30d": 70
     },
     {
       "name": "아이작품",
@@ -470,7 +470,7 @@
         "Web"
       ],
       "status": "wip",
-      "last_commit": "2026-12-24",
+      "last_commit": "2026-12-25",
       "links": {
         "repo": null,
         "live": null
@@ -478,6 +478,10 @@
       "fingerprint": 0.0,
       "summary_stale": true,
       "log": [
+        {
+          "date": "2026-12-25",
+          "text": "규제 자료를 기다리지 않고 입력 화면부터 보여주기"
+        },
         {
           "date": "2026-12-24",
           "text": "스레드 글 삭제와 사이트 방문 기록"
@@ -493,14 +497,10 @@
         {
           "date": "2026-12-23",
           "text": "스레드 영상에 수도권 지도 전체가 보이게 변경"
-        },
-        {
-          "date": "2026-12-23",
-          "text": "스레드 다음 글 초안과 화면 영상 추가"
         }
       ],
       "log_private": false,
-      "activity_30d": 67
+      "activity_30d": 68
     },
     {
       "name": "앱인토스_짠냥",
@@ -512,7 +512,7 @@
         "Web"
       ],
       "status": "wip",
-      "last_commit": "2026-12-24",
+      "last_commit": "2026-12-25",
       "links": {
         "repo": null,
         "live": null
@@ -520,6 +520,10 @@
       "fingerprint": 0.0,
       "summary_stale": true,
       "log": [
+        {
+          "date": "2026-12-25",
+          "text": "53 출시와 12-24 유입 기록"
+        },
         {
           "date": "2026-12-24",
           "text": "12-24 콘솔 수치와 알림 가능 방식"
@@ -535,14 +539,10 @@
         {
           "date": "2026-12-23",
           "text": "안내 띠를 얇게(64→48), 첫 안내 문구 4개가 돌아가며 바뀜"
-        },
-        {
-          "date": "2026-12-23",
-          "text": "첫 안내 문구를 '짠냥이에게 돈이 생겨요'로"
         }
       ],
       "log_private": false,
-      "activity_30d": 256
+      "activity_30d": 257
     },
     {
       "name": "앱인토스_철학한판",
