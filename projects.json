@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25",
+  "generated_at": "2026-12-26",
   "projects": [
     {
       "name": "AI_Movie",
@@ -331,7 +331,7 @@
         }
       ],
       "log_private": false,
-      "activity_30d": 9
+      "activity_30d": 1
     },
     {
       "name": "Vision_FB_SW",
@@ -437,7 +437,7 @@
         }
       ],
       "log_private": false,
-      "activity_30d": 70
+      "activity_30d": 66
     },
     {
       "name": "아이작품",
