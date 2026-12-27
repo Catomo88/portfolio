@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26",
+  "generated_at": "2026-12-27",
   "projects": [
     {
       "name": "AI_Movie",
@@ -331,7 +331,7 @@
         }
       ],
       "log_private": false,
-      "activity_30d": 1
+      "activity_30d": 0
     },
     {
       "name": "Vision_FB_SW",
@@ -437,7 +437,7 @@
         }
       ],
       "log_private": false,
-      "activity_30d": 66
+      "activity_30d": 63
     },
     {
       "name": "아이작품",
@@ -512,7 +512,7 @@
         "Web"
       ],
       "status": "wip",
-      "last_commit": "2026-12-25",
+      "last_commit": "2026-12-27",
       "links": {
         "repo": null,
         "live": null
@@ -520,6 +520,10 @@
       "fingerprint": 0.0,
       "summary_stale": true,
       "log": [
+        {
+          "date": "2026-12-27",
+          "text": "12-27 콘솔 수치와 릴스 네 편 조회"
+        },
         {
           "date": "2026-12-25",
           "text": "53 출시와 12-24 유입 기록"
@@ -535,14 +539,10 @@
         {
           "date": "2026-12-23",
           "text": "목표 띠를 소식 띠로 — 월급·목표·편지·새 가구·오늘의 부탁이 차례로, 누르면 그 화면으로"
-        },
-        {
-          "date": "2026-12-23",
-          "text": "안내 띠를 얇게(64→48), 첫 안내 문구 4개가 돌아가며 바뀜"
         }
       ],
       "log_private": false,
-      "activity_30d": 257
+      "activity_30d": 258
     },
     {
       "name": "앱인토스_철학한판",
@@ -554,7 +554,7 @@
         "Web"
       ],
       "status": "wip",
-      "last_commit": "2026-12-23",
+      "last_commit": "2026-12-27",
       "links": {
         "repo": null,
         "live": null
@@ -562,6 +562,10 @@
       "fingerprint": 0.0,
       "summary_stale": true,
       "log": [
+        {
+          "date": "2026-12-27",
+          "text": "스레드 첫 홍보 글 게시 확인"
+        },
         {
           "date": "2026-12-23",
           "text": "첫 홍보 글 스레드 예약 기록"
@@ -577,14 +581,10 @@
         {
           "date": "2026-12-23",
           "text": "세 번째 한판 뒤 토스 리뷰 요청 추가"
-        },
-        {
-          "date": "2026-12-23",
-          "text": "매일 알림 집계 확인(완료 2), 리뷰 요청 기능 조사 기록"
         }
       ],
       "log_private": false,
-      "activity_30d": 95
+      "activity_30d": 96
     },
     {
       "name": "여행계획",
