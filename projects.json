@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27",
+  "generated_at": "2026-12-28",
   "projects": [
     {
       "name": "AI_Movie",
@@ -344,7 +344,7 @@
         "Web"
       ],
       "status": "wip",
-      "last_commit": "2026-12-23",
+      "last_commit": "2026-12-28",
       "links": {
         "repo": "https://github.com/Catomo88/Vision_FB_SW",
         "live": null
@@ -353,7 +353,7 @@
       "summary_stale": false,
       "log": [],
       "log_private": true,
-      "activity_30d": 19
+      "activity_30d": 21
     },
     {
       "name": "결함진단피드백_SW",
@@ -512,7 +512,7 @@
         "Web"
       ],
       "status": "wip",
-      "last_commit": "2026-12-27",
+      "last_commit": "2026-12-28",
       "links": {
         "repo": null,
         "live": null
@@ -521,28 +521,28 @@
       "summary_stale": true,
       "log": [
         {
-          "date": "2026-12-27",
-          "text": "12-27 콘솔 수치와 릴스 네 편 조회"
+          "date": "2026-12-28",
+          "text": "만화방 스레드 글 20:17 예약 기록"
         },
         {
-          "date": "2026-12-25",
-          "text": "53 출시와 12-24 유입 기록"
+          "date": "2026-12-28",
+          "text": "만화방 릴스 예약과 스레드 임시 저장 기록"
         },
         {
-          "date": "2026-12-24",
-          "text": "12-24 콘솔 수치와 알림 가능 방식"
+          "date": "2026-12-28",
+          "text": "스레드 글 짧은 자랑으로 다시"
         },
         {
-          "date": "2026-12-23",
-          "text": "53 검토 요청"
+          "date": "2026-12-28",
+          "text": "스레드 글 가구 수 표현 바로잡음"
         },
         {
-          "date": "2026-12-23",
-          "text": "목표 띠를 소식 띠로 — 월급·목표·편지·새 가구·오늘의 부탁이 차례로, 누르면 그 화면으로"
+          "date": "2026-12-28",
+          "text": "만화방 영상 릴스 소개 글과 스레드 글 분리"
         }
       ],
       "log_private": false,
-      "activity_30d": 258
+      "activity_30d": 284
     },
     {
       "name": "앱인토스_철학한판",
@@ -554,7 +554,7 @@
         "Web"
       ],
       "status": "wip",
-      "last_commit": "2026-12-27",
+      "last_commit": "2026-12-28",
       "links": {
         "repo": null,
         "live": null
@@ -562,6 +562,14 @@
       "fingerprint": 0.0,
       "summary_stale": true,
       "log": [
+        {
+          "date": "2026-12-28",
+          "text": "철문점과 글감 따로 두기로 결정"
+        },
+        {
+          "date": "2026-12-28",
+          "text": "웹 테스트: 토스 버튼과 들어온 곳 세기, 콘솔 핵심 지표 기록"
+        },
         {
           "date": "2026-12-27",
           "text": "스레드 첫 홍보 글 게시 확인"
@@ -573,18 +581,10 @@
         {
           "date": "2026-12-23",
           "text": "20261223-12 출시 기록"
-        },
-        {
-          "date": "2026-12-23",
-          "text": "20261223-12 검토 요청 기록"
-        },
-        {
-          "date": "2026-12-23",
-          "text": "세 번째 한판 뒤 토스 리뷰 요청 추가"
         }
       ],
       "log_private": false,
-      "activity_30d": 96
+      "activity_30d": 98
     },
     {
       "name": "여행계획",
