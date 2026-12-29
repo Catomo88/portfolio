@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28",
+  "generated_at": "2026-12-29",
   "projects": [
     {
       "name": "AI_Movie",
@@ -344,7 +344,7 @@
         "Web"
       ],
       "status": "wip",
-      "last_commit": "2026-12-28",
+      "last_commit": "2026-12-29",
       "links": {
         "repo": "https://github.com/Catomo88/Vision_FB_SW",
         "live": null
@@ -353,7 +353,7 @@
       "summary_stale": false,
       "log": [],
       "log_private": true,
-      "activity_30d": 21
+      "activity_30d": 24
     },
     {
       "name": "결함진단피드백_SW",
@@ -470,7 +470,7 @@
         "Web"
       ],
       "status": "wip",
-      "last_commit": "2026-12-25",
+      "last_commit": "2026-12-29",
       "links": {
         "repo": null,
         "live": null
@@ -478,6 +478,14 @@
       "fingerprint": 0.0,
       "summary_stale": true,
       "log": [
+        {
+          "date": "2026-12-29",
+          "text": "네이버 블로그 첫 글 초안과 사진"
+        },
+        {
+          "date": "2026-12-29",
+          "text": "첫 화면 문서에 동네 페이지 링크를 처음부터 넣어 검색엔진이 찾을 수 있게"
+        },
         {
           "date": "2026-12-25",
           "text": "규제 자료를 기다리지 않고 입력 화면부터 보여주기"
@@ -489,18 +497,10 @@
         {
           "date": "2026-12-23",
           "text": "스레드 목돈 글 게시 기록"
-        },
-        {
-          "date": "2026-12-23",
-          "text": "스레드 초안과 영상을 목돈 중심으로 고침"
-        },
-        {
-          "date": "2026-12-23",
-          "text": "스레드 영상에 수도권 지도 전체가 보이게 변경"
         }
       ],
       "log_private": false,
-      "activity_30d": 68
+      "activity_30d": 70
     },
     {
       "name": "앱인토스_짠냥",
@@ -512,7 +512,7 @@
         "Web"
       ],
       "status": "wip",
-      "last_commit": "2026-12-28",
+      "last_commit": "2026-12-29",
       "links": {
         "repo": null,
         "live": null
@@ -521,28 +521,28 @@
       "summary_stale": true,
       "log": [
         {
+          "date": "2026-12-29",
+          "text": "구경 프로모션 시작 기록"
+        },
+        {
+          "date": "2026-12-29",
+          "text": "구경 프로모션 검토 요청 기록"
+        },
+        {
+          "date": "2026-12-29",
+          "text": "구경 프로모션 1만 원 시험안"
+        },
+        {
           "date": "2026-12-28",
           "text": "만화방 스레드 글 20:17 예약 기록"
         },
         {
           "date": "2026-12-28",
           "text": "만화방 릴스 예약과 스레드 임시 저장 기록"
-        },
-        {
-          "date": "2026-12-28",
-          "text": "스레드 글 짧은 자랑으로 다시"
-        },
-        {
-          "date": "2026-12-28",
-          "text": "스레드 글 가구 수 표현 바로잡음"
-        },
-        {
-          "date": "2026-12-28",
-          "text": "만화방 영상 릴스 소개 글과 스레드 글 분리"
         }
       ],
       "log_private": false,
-      "activity_30d": 284
+      "activity_30d": 287
     },
     {
       "name": "앱인토스_철학한판",
@@ -554,7 +554,7 @@
         "Web"
       ],
       "status": "wip",
-      "last_commit": "2026-12-28",
+      "last_commit": "2026-12-29",
       "links": {
         "repo": null,
         "live": null
@@ -562,6 +562,10 @@
       "fingerprint": 0.0,
       "summary_stale": true,
       "log": [
+        {
+          "date": "2026-12-29",
+          "text": "구경 프로모션 1만 원 시험안(짠냥이 결과 대기)"
+        },
         {
           "date": "2026-12-28",
           "text": "철문점과 글감 따로 두기로 결정"
@@ -577,14 +581,10 @@
         {
           "date": "2026-12-23",
           "text": "첫 홍보 글 스레드 예약 기록"
-        },
-        {
-          "date": "2026-12-23",
-          "text": "20261223-12 출시 기록"
         }
       ],
       "log_private": false,
-      "activity_30d": 98
+      "activity_30d": 99
     },
     {
       "name": "여행계획",
